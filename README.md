@@ -1,3 +1,5 @@
+![Yazid Titah, CIOL MCIL Certified professional translator](assets/banner.svg)
+
 # Yazid Titah
 
 **CIOL MCIL Certified professional translator**
