@@ -1,9 +1,5 @@
 ![Yazid Titah, CIOL MCIL Certified professional translator](assets/banner.svg)
 
-# Yazid Titah
-
-**CIOL MCIL Certified professional translator**
-
 Freelance translator and linguist with over 11 years of experience in medical, technical and financial translation, working for language service providers and localization companies.
 
 📧 titahyazid@gmail.com · [LinkedIn](https://linkedin.com/in/yazid-t-166923221) · [ProZ](https://proz.com/profile/3327313) · [Smartcat](https://smartcat.com/marketplace/user/yazid-titah)
