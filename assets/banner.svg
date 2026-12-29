@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2238"/><stop offset="1" stop-color="#1f4a6e"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="14" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2">
+    <circle cx="1060" cy="150" r="190"/><circle cx="1060" cy="150" r="130"/><circle cx="1060" cy="150" r="70"/>
+  </g>
+  <rect x="70" y="72" width="6" height="156" fill="#d9b266"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="104" y="125" font-size="56" font-weight="700" fill="#ffffff">Yazid Titah</text>
+    <text x="104" y="172" font-size="26" fill="#d9b266">CIOL MCIL Certified professional translator</text>
+    <text x="104" y="219" font-size="22" fill="#dbe6f0">Kabyle (Tamazight)  ·  Arabic  ·  French  ·  English</text>
+  </g>
+</svg>
